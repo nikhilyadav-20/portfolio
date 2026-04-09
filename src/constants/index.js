@@ -20,6 +20,8 @@ import {
   carrent,
   jobit,
   tripguide,
+  Finance,
+  weather,  
   threejs,
 } from "../assets";
 
@@ -261,6 +263,48 @@ const projects = [
     ],
     image: tripguide,
     source_code_link: "https://github.com/nikhilyadav-20/CodeSight_AI",
+  },
+  {
+    name: "Finance Tracker",
+    description:
+      "Web-based platform that allows users to track their expenses, set budgets, and gain insights into their financial habits, helping them make informed decisions about their money.",
+    tags: [
+      {
+        name: "ReactJS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "API",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Chart.js",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: Finance,
+    source_code_link: "https://github.com/nikhilyadav-20/finco-overview",
+  },
+  {
+    name: "Weather App",
+    description:
+      "Web-based platform that allows users to view current weather conditions and forecasts for their location, helping them plan their day accordingly.",
+    tags: [
+      {
+        name: "Python",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "FastAPI",
+        color: "green-text-gradient",
+      },
+      {
+        name: "OpenWeatherMap API",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: weather,
+    source_code_link: "https://github.com/nikhilyadav-20/weather-app",
   },
 ];
 

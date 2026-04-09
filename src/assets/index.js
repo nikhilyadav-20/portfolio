@@ -28,6 +28,8 @@ import Infomaticae from "./company/Infomaticae.png";
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
+import Finance from "./Finance.png";
+import weather from "./weather.png";
 
 export {
   logo,
@@ -56,4 +58,6 @@ export {
   carrent,
   jobit,
   tripguide,
+  Finance,
+  weather,
 };
